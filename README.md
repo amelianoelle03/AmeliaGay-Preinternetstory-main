@@ -10,7 +10,7 @@ Open `index.html` in a browser, or serve this folder with the VS Code Live Serve
 
 Publish the entire folder to GitHub Pages, including `style.css`, `script.js`, and `assets/images/`. All asset paths are relative, so the site works under a GitHub Pages project path. Verify that every file is committed and pushed before publishing. The root-level source images are retained as originals; the page uses the optimized copies in `assets/images/`.
 
-The two photographs are standard sRGB JPEGs, resized from the original family images without cropping. The envelope is an optimized sRGB PNG, and the original favicon is copied into the same assets folder. Images retain their proportions. The typefaces are loaded from Google Fonts when available, with local serif fallbacks for offline use.
+The two photographs are standard sRGB JPEGs, resized from the original family images without cropping. The envelope is an optimized sRGB PNG. The letter favicon is provided in SVG and PNG formats. Images retain their proportions. The typefaces are loaded from Google Fonts when available, with local serif fallbacks for offline use.
 
 ## Interaction and accessibility
 
